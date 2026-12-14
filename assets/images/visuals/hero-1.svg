@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Precast Concrete Manufacturing Facility">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2E54"/>
+      <stop offset="100%" stop-color="#071E38"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(85,232,169,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <!-- Subtle architectural border frame -->
+  <rect x="18" y="18" width="1564" height="864" fill="none" stroke="#55E8A9" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Diagram -->
+  <g stroke="#55E8A9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="2" opacity="0.32">
+      <path d="M980 650 L1180 510 L1460 510 L1460 650 Z" fill="#55E8A9" fill-opacity="0.06"/>
+      <path d="M1060 510 L1060 320 L1380 320 L1380 510"/>
+      <line x1="940" y1="650" x2="1520" y2="650"/>
+      <path d="M1100 650 L1100 540 L1160 540 L1160 620 L1340 620 L1340 540 L1400 540 L1400 650" stroke-width="3"/>
+      <line x1="1120" y1="220" x2="1120" y2="320" stroke-dasharray="8 8"/>
+      <line x1="1320" y1="220" x2="1320" y2="320" stroke-dasharray="8 8"/>
+      <rect x="1080" y="190" width="280" height="30"/>
+      <circle cx="1220" cy="205" r="8"/>
+    </g>
+  </g>
+</svg>

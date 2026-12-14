@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-label="Royal Rays Infratech Manufacturing Plant">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(10,46,84,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="620" fill="url(#bg)"/>
+  <rect width="900" height="620" fill="url(#grid)"/>
+  <!-- Subtle architectural border frame -->
+  <rect x="18" y="18" width="864" height="584" fill="none" stroke="#0A2E54" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Diagram -->
+  <g stroke="#0A2E54" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="2.5">
+      <path d="M120 430 L120 250 L280 190 L280 250 L440 190 L440 250 L600 190 L600 430 Z" fill="#0A2E54" fill-opacity="0.10"/>
+      <rect x="640" y="230" width="140" height="200" fill="#0A2E54" fill-opacity="0.12"/>
+      <line x1="80" y1="430" x2="820" y2="430" stroke="#0F9D68" stroke-width="3"/>
+      <rect x="180" y="320" width="90" height="110" fill="#F1F5F9"/>
+      <rect x="340" y="320" width="90" height="110" fill="#F1F5F9"/>
+      <rect x="680" y="150" width="60" height="80" stroke="#0F9D68"/>
+    </g>
+  </g>
+  <!-- Bottom technical caption strip -->
+  <rect x="18" y="528" width="864" height="74" fill="#E2E8F0" fill-opacity="0.88"/>
+  <rect x="18" y="528" width="5" height="74" fill="#0F9D68"/>
+  <text x="38" y="562" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#0A2E54">Royal Rays Infratech Manufacturing Plant</text>
+  <text x="38" y="586" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#475569">Village Miroli, Ahmedabad–Dholka Road, Daskroi, Gujarat 382210</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" role="img" aria-label="Logistics &amp; Commercial Perimeter Systems">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2E54"/>
+      <stop offset="100%" stop-color="#071E38"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(85,232,169,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="540" fill="url(#bg)"/>
+  <rect width="800" height="540" fill="url(#grid)"/>
+  <!-- Subtle architectural border frame -->
+  <rect x="18" y="18" width="764" height="504" fill="none" stroke="#55E8A9" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Diagram -->
+  <g stroke="#55E8A9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="2.5" opacity="0.48">
+      <rect x="130" y="180" width="540" height="190" fill="#55E8A9" fill-opacity="0.07"/>
+      <line x1="265" y1="180" x2="265" y2="370"/>
+      <line x1="400" y1="180" x2="400" y2="370"/>
+      <line x1="535" y1="180" x2="535" y2="370"/>
+      <line x1="130" y1="243" x2="670" y2="243"/>
+      <line x1="130" y1="306" x2="670" y2="306"/>
+    </g>
+  </g>
+  <!-- Bottom technical caption strip -->
+  <rect x="18" y="448" width="764" height="74" fill="#071E38" fill-opacity="0.88"/>
+  <rect x="18" y="448" width="5" height="74" fill="#10B981"/>
+  <text x="38" y="482" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Logistics &amp; Commercial Perimeter Systems</text>
+  <text x="38" y="506" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#94A3B8">Application Scope: Commercial / Industrial • Precast Compound Walls &amp; Drainage</text>
+</svg>
